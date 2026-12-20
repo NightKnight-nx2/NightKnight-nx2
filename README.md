@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Musa Buğra Demir" width="100%">
+  <img src="./assets/banner-mission-control.svg" alt="Terminal style header with a radar of five teams" width="100%">
 </p>
 
 <p align="center">
@@ -22,11 +22,19 @@ I am a 4th-year Computer Engineering student at Ege University (İzmir, Türkiye
 | 🎮 **Games** | Game and level designer at Aegean Crafters (Unity). *Dual Protocol: The Case of Eva & Miles* is on Steam with 80K wishlists and 10K sales |
 | 🛰️ **Now** | Leading TerraSync, an open-source satellite + IoT urban climate risk project (Bornova pilot), and a new unannounced game |
 
+## How a boat thinks
+
+The autonomy stack I wrote for the Mavi İnci unmanned surface vehicle. The same code runs in Gazebo with ArduPilot SITL and on the real Jetson + Pixhawk vehicle.
+
+<p align="center"><img src="./assets/mavi-inci-pipeline.svg" alt="Mavi İnci USV autonomy pipeline" width="100%"></p>
+
+Source: [ida_* repositories](https://github.com/NightKnight-nx2/?tab=repositories&q=ida_) · [ida_yolo_trt](https://github.com/NightKnight-nx2/ida_yolo_trt) · [ida_mission](https://github.com/NightKnight-nx2/ida_mission) · [ida_safety](https://github.com/NightKnight-nx2/ida_safety) · [ida_mavros_bridge_core](https://github.com/NightKnight-nx2/ida_mavros_bridge_core)
+
 ## Tech stack
 
 | | |
 |:--|:--|
-| **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white" alt="C"> <img src="https://img.shields.io/badge/C#-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/JavaScript-B59B00?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/PowerShell-2C5E91?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"> |
+| **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white" alt="C"> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/JavaScript-B59B00?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/PowerShell-2C5E91?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"> |
 | **AI & Computer Vision** | <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO"> <img src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="TensorRT"> <img src="https://img.shields.io/badge/OpenCV-27338E?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"> <img src="https://img.shields.io/badge/MediaPipe-4285F4?style=flat-square&logo=google&logoColor=white" alt="MediaPipe"> <img src="https://img.shields.io/badge/XGBoost-1E7A3C?style=flat-square" alt="XGBoost"> <img src="https://img.shields.io/badge/Reinforcement_Learning-6D28D9?style=flat-square" alt="Reinforcement Learning"> |
 | **Robotics & Autonomy** | <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2"> <img src="https://img.shields.io/badge/Nav2-0F766E?style=flat-square" alt="Nav2"> <img src="https://img.shields.io/badge/MAVLink_/_MAVROS-0B5D8C?style=flat-square" alt="MAVLink / MAVROS"> <img src="https://img.shields.io/badge/Gazebo-E8710A?style=flat-square" alt="Gazebo"> <img src="https://img.shields.io/badge/ArduPilot_SITL-1F2937?style=flat-square" alt="ArduPilot SITL"> <img src="https://img.shields.io/badge/Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="Jetson"> <img src="https://img.shields.io/badge/Kalman_Filter-7C3AED?style=flat-square" alt="Kalman Filter"> |
 | **Embedded & Hardware** | <img src="https://img.shields.io/badge/ESP32-111111?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"> <img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP-IDF"> <img src="https://img.shields.io/badge/FreeRTOS-3E8E41?style=flat-square" alt="FreeRTOS"> <img src="https://img.shields.io/badge/LVGL-16A34A?style=flat-square" alt="LVGL"> <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32"> <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"> <img src="https://img.shields.io/badge/LoRa-1D4ED8?style=flat-square" alt="LoRa"> |
@@ -55,11 +63,30 @@ I am a 4th-year Computer Engineering student at Ege University (İzmir, Türkiye
 
 More in the [repositories tab](https://github.com/NightKnight-nx2/?tab=repositories).
 
+## 🎮 Games
+
+Game and level designer at Aegean Crafters. All built in Unity.
+
+<table>
+  <tr>
+    <td align="center"><a href="https://store.steampowered.com/app/4660280/DUAL_PROTOCOL_The_Case_of_Eva_Miles/"><img src="./assets/dual-protocol.webp" width="400" alt="Dual Protocol: The Case of Eva and Miles on Steam"></a><br><b>Dual Protocol: The Case of Eva &amp; Miles</b><br><sub>Released on Steam · 80K wishlists · 10K sales</sub></td>
+    <td align="center"><a href="https://store.steampowered.com/app/4244790/Spacey_Space_Burger/"><img src="./assets/spacey-space-burger.webp" width="400" alt="Spacey Space Burger on Steam"></a><br><b>Spacey Space Burger</b><br><sub>On hold · game, level and mechanics design</sub></td>
+  </tr>
+</table>
+
 ## Recognition
 
 - 🌍 **World top 20**, IEEE Region 8 Student Hardware Contest 2026 (AquaVena, team EGEduino)
 - 🏅 **IEEEXtreme 20.0:** 3rd in Türkiye, 32nd worldwide among about 9,000 teams (IEEEXtreme 19.0: 33rd in Türkiye, 1071st worldwide)
 - 🥇 **Monad Blitz Hackathon:** "Best Idea" and "Most Sustainable Idea"
 - 🎓 **STEM volunteer:** STAR Project, Teach and Make, Children in Power, Hour of Code
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NightKnight-nx2/NightKnight-nx2/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NightKnight-nx2/NightKnight-nx2/output/github-snake.svg">
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/NightKnight-nx2/NightKnight-nx2/output/github-snake.svg">
+  </picture>
+</p>
 
 <p align="center"><sub>Advancing Technology for Humanity</sub></p>
