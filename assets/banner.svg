@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Musa Buğra Demir, Computer Engineering, Autonomous Systems, Game Design">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#16233B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+  <circle cx="1060" cy="70" r="150" fill="#38BDF8" fill-opacity="0.07"/>
+  <circle cx="1130" cy="250" r="110" fill="#818CF8" fill-opacity="0.08"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="104" font-size="20" letter-spacing="4" fill="#38BDF8" font-weight="600">COMPUTER ENGINEERING · EGE UNIVERSITY</text>
+    <text x="64" y="172" font-size="64" font-weight="700" fill="#F8FAFC">Musa Buğra Demir</text>
+    <rect x="64" y="192" width="120" height="4" rx="2" fill="url(#accent)"/>
+    <text x="64" y="236" font-size="24" fill="#CBD5E1">Control, perception and communication software for autonomous vehicles</text>
+    <text x="64" y="270" font-size="18" fill="#94A3B8">Chair, IEEE Ege Student Branch  ·  Teknofest team captain  ·  Game designer</text>
+  </g>
+</svg>
